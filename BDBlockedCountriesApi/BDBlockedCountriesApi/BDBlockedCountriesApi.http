@@ -1,0 +1,6 @@
+@BDBlockedCountriesApi_HostAddress = http://localhost:5239
+
+GET {{BDBlockedCountriesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
